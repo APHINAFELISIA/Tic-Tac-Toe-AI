@@ -65,8 +65,4 @@ python tic_tac_toe.py
 * Build GUI (Tkinter)
 * Convert to web app
 
----
 
-## 📌 Author
-
-Your Name
